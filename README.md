@@ -1,4 +1,3 @@
-Aqui está o conteúdo completo e concatenado para o seu arquivo README.md, estruturado de forma profissional:
 🕵️ Guia de Quebra de Hashes: John the Ripper & Hash-ID
 
 Este repositório fornece um guia prático sobre o fluxo de trabalho para identificação de algoritmos de hash e recuperação de senhas utilizando técnicas de força bruta e dicionário.
